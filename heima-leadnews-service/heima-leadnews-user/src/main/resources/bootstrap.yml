@@ -1,0 +1,15 @@
+server:
+  port: 51801
+spring:
+  application:
+    name: leadnews-user
+  cloud:
+    nacos:
+      discovery:
+        server-addr: 120.26.253.241:8848
+      config:
+        server-addr: 120.26.253.241:8848
+        file-extension: yml
+logging:
+  level:
+    com.alibaba.cloud.nacos.config: DEBUG # Nacos配置拉取日志级别设为DEBUG
